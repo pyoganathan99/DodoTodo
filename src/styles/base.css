@@ -1,0 +1,14 @@
+html {
+    font-family: var(--dodo-font-family-base);
+}
+
+hr {
+    border: solid 1px var(--dodo-divider);
+}
+
+html,
+body {
+    margin: 0;
+    height: 100%;
+    overflow: hidden;
+}
