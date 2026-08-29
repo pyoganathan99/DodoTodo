@@ -1,9 +1,17 @@
 <script setup>
+import { ref } from 'vue';
 
+const emit = defineEmits(['submit']);
+const text= ref('');
+
+function handleEnter() {
+    emit('submit', text.value);
+    text.value = '';
+}
 </script>
 
 <template lang="pug">
-    input(placeholder='Add items')
+    input(placeholder='Add items' @keyup.enter="handleEnter" v-model="text")
 </template>
 
 <style lang="css" scoped>

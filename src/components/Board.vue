@@ -4,18 +4,13 @@ import List from './List.vue';
 
 <template lang="pug">
     div.grid
-        List(accent="#C8A2C8")
-        List(accent="#A0c3d2")
         List
         List
         List
         List
-        List(accent="#fdba9c")
-        //- List
-        //- List
-        //- List
-        //- List
-        //- List
+        List
+        List
+        List
 </template>
 
 <style lang="css">
